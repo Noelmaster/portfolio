@@ -94,7 +94,7 @@ a{color:inherit}
 .clip:hover .frame{border-color:var(--cap)}
 .frame.wide{aspect-ratio:16/9}
 .wall.single{grid-template-columns:1fr;max-width:900px}
-.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.frame iframe,.frame video{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;background:#000}
 .empty{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:14px;font:700 11px var(--mono);color:var(--muted);text-transform:uppercase;
   background:linear-gradient(160deg,#1c1c22,#101014 60%),var(--panel)}
 .empty::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,225,77,.07) 50%,transparent 70%);background-size:250% 100%;animation:shine 2.6s linear infinite}
@@ -164,8 +164,9 @@ a{color:inherit}
   <span class="rec">Noelmaster</span>
   <nav>
     <a href="#ugc">UGC Ads</a>
-    <a href="#ai">AI Video</a>
-    <a href="#broll">AI B-roll</a>
+    <a href="#aiugc">AI UGC</a>
+    <a href="#ai">3D Animation</a>
+    <a href="#product">3D Product</a>
     <a href="#vsl">VSL</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -177,7 +178,7 @@ a{color:inherit}
       <div class="kicker">Short-form &amp; AI video editor · <b>Available now</b></div>
       <h1 class="caption" id="cap">I make ads people don't scroll past</h1>
       <div class="sub">
-        <p>UGC, direct response and fully <strong>AI-generated ads</strong> for Meta, TikTok and Reels. Strong hooks in the first 3 seconds, tight pacing, and AI b-roll that blends with real footage.</p>
+        <p>UGC, direct response and fully <strong>AI-generated ads</strong> for Meta, TikTok and Reels. Strong hooks in the first 3 seconds, tight pacing, 3D animated stories and premium product renders.</p>
         <a class="cta" href="#ugc">See all work <span>→</span></a>
       </div>
     </div>
@@ -185,8 +186,8 @@ a{color:inherit}
   </section>
 
   <div class="marquee" aria-hidden="true"><div class="track">
-    <span>UGC Ads</span><span>AI UGC</span><span>Direct Response</span><span>AI B-roll</span><span>Hooks 0–3s</span><span>Meta</span><span>TikTok</span><span>Reels</span><span>VSL</span>
-    <span>UGC Ads</span><span>AI UGC</span><span>Direct Response</span><span>AI B-roll</span><span>Hooks 0–3s</span><span>Meta</span><span>TikTok</span><span>Reels</span><span>VSL</span>
+    <span>UGC Ads</span><span>AI UGC</span><span>Direct Response</span><span>3D Animation</span><span>3D Product</span><span>Hooks 0–3s</span><span>Meta</span><span>TikTok</span><span>Reels</span><span>VSL</span>
+    <span>UGC Ads</span><span>AI UGC</span><span>Direct Response</span><span>3D Animation</span><span>3D Product</span><span>Hooks 0–3s</span><span>Meta</span><span>TikTok</span><span>Reels</span><span>VSL</span>
   </div></div>
 
   <div class="wrap stats">
@@ -205,27 +206,36 @@ a{color:inherit}
     <div class="wall" data-section="ugc"></div>
   </section>
 
-  <section class="wrap track-sec" id="ai">
+  <section class="wrap track-sec" id="aiugc">
     <div class="track-head">
       <span class="track-id">V2</span>
-      <h2>AI UGC &amp; <em>AI animation</em></h2>
-      <p>Complete AI ads from prompt to final export: generation, picking the best takes, editing, sound design.</p>
+      <h2>AI UGC <em>testimonials</em></h2>
+      <p>Realistic AI creators talking straight to camera, holding the product, in the setting your customer lives in. No shoot, no talent fees, new angles in days.</p>
+    </div>
+    <div class="wall" data-section="aiugc"></div>
+  </section>
+
+  <section class="wrap track-sec" id="ai">
+    <div class="track-head">
+      <span class="track-id">V3</span>
+      <h2>3D animated <em>ads</em></h2>
+      <p>Pixar-style characters and short stories that sell: the product becomes a character, the hook is a joke, the ending is the offer.</p>
     </div>
     <div class="wall" data-section="ai"></div>
   </section>
 
-  <section class="wrap track-sec" id="broll">
+  <section class="wrap track-sec" id="product">
     <div class="track-head">
-      <span class="track-id">V3</span>
-      <h2>AI b-roll that <em>blends in</em></h2>
-      <p>Generated supporting shots matched to the lighting, lens and grain of real footage, so the cut never breaks.</p>
+      <span class="track-id">V4</span>
+      <h2>3D product <em>&amp; VFX</em></h2>
+      <p>Premium product renders from a simple photo: studio light, floating ingredients, particles and macro textures, ready for ads and launch pages.</p>
     </div>
-    <div class="wall" data-section="broll"></div>
+    <div class="wall" data-section="product"></div>
   </section>
 
   <section class="wrap track-sec" id="vsl">
     <div class="track-head">
-      <span class="track-id">V4</span>
+      <span class="track-id">V5</span>
       <h2>VSL &amp; <em>long-form</em></h2>
       <p>Longer sales videos built to hold attention and drive the purchase, from the opening hook to the final offer.</p>
     </div>
@@ -254,7 +264,7 @@ a{color:inherit}
   <div class="tl-in">
     <span class="tc" id="tc">00:00:00:00</span>
     <div class="lane">
-      <a href="#cap">Hook</a><a href="#ugc">UGC</a><a href="#ai">AI</a><a href="#broll">B-roll</a><a href="#vsl">VSL</a><a href="#contact">CTA</a>
+      <a href="#cap">Hook</a><a href="#ugc">UGC</a><a href="#aiugc">AI UGC</a><a href="#ai">3D</a><a href="#product">Product</a><a href="#vsl">VSL</a><a href="#contact">CTA</a>
       <span class="head" id="head"></span>
     </div>
     <span class="dur">00:00:30:00</span>
@@ -262,14 +272,15 @@ a{color:inherit}
 </div>
 
 <script>
-// EDIT HERE: YouTube video ID = the part after /shorts/ or ?v=
-// youtube.com/shorts/AbC123xyz  ->  id: "AbC123xyz"
+// EDIT HERE
+// YouTube video: id = the part after /shorts/ or ?v=  (youtube.com/shorts/AbC123xyz -> id: "AbC123xyz")
+// Video file in this repo: src = "videos/name.mp4" (+ poster = "videos/name.jpg" for the cover)
 const VIDEOS = {
   // The 3 clips next to the headline: they play automatically, muted, on loop
   hero: [
     { id: "-c_ESn2qvx8", title: "Customer testimonial", info: "UGC" },
-    { id: "pxca_W4P47Y", title: "Beauty vs money", info: "AI video" },
-    { id: "DQ_Sv4X7rPA", title: "Influencer edit", info: "UGC · Organic" },
+    { src: "videos/omega3.mp4", poster: "videos/omega3.jpg", title: "Omega 3 story ad", info: "3D animation" },
+    { src: "videos/testo-woman.mp4", poster: "videos/testo-woman.jpg", title: "Beach testimonial", info: "AI UGC" },
   ],
   ugc: [
     { id: "-c_ESn2qvx8", title: "Customer testimonial", info: "Meta · UGC" },
@@ -277,33 +288,43 @@ const VIDEOS = {
     { id: "SGtCByxlBOY", title: "Supplement sales creative", info: "Meta · Direct response" },
     { id: "_MAqUdczeVA", title: "Fitlab app promo", info: "App install · DR" },
   ],
+  aiugc: [
+    { src: "videos/testo-man.mp4", poster: "videos/testo-man.jpg", title: "Selfie-cam testimonial", info: "AI UGC · Supplement" },
+    { src: "videos/testo-woman.mp4", poster: "videos/testo-woman.jpg", title: "Beach testimonial", info: "AI UGC · Supplement" },
+  ],
   ai: [
+    { src: "videos/omega3.mp4", poster: "videos/omega3.jpg", title: "Omega 3 story ad", info: "3D animation · Storytelling" },
+    { src: "videos/collagen.mp4", poster: "videos/collagen.jpg", title: "Collagen character ad", info: "3D animation · Humor" },
     { id: "pxca_W4P47Y", title: "Beauty vs money", info: "AI video · Viral format" },
     { id: "MEuIx7fDwRk", title: "Halloween themed ad", info: "AI · Seasonal meme" },
     { id: "Cawx148IzxI", title: "Discord meme", info: "AI · Meme format" },
-    { id: "", title: "Selfie-cam testimonial", info: "AI UGC" },
+  ],
+  product: [
+    { src: "videos/creatine-vfx.mp4", poster: "videos/creatine-vfx.jpg", title: "Creatine gummy render", info: "3D product · Before / after" },
   ],
   vsl: [
     { id: "szVcTdpWWWY", title: "Supplement VSL", info: "Video sales letter · 16:9", wide: true },
   ],
-  broll: [
-    { id: "", title: "Real + AI blend", info: "Mixed · 0:24" },
-    { id: "", title: "Lifestyle inserts", info: "AI b-roll · 0:12" },
-    { id: "", title: "Real vs AI shot", info: "Side by side · 0:15" },
-    { id: "", title: "Product close-ups", info: "AI b-roll · 0:10" },
-  ],
 };
 
 let n = 0;
+const player = (v, hero) => v.src
+  ? `<video src="${v.src}"${v.poster ? ` poster="${v.poster}"` : ""} playsinline ${hero ? "autoplay muted loop" : 'controls preload="none"'} title="${v.title}"></video>`
+  : v.id
+  ? `<iframe src="https://www.youtube.com/embed/${v.id}?rel=0&modestbranding=1&playsinline=1${hero ? `&autoplay=1&mute=1&loop=1&controls=0&playlist=${v.id}` : ""}" title="${v.title}" ${hero ? "" : 'loading="lazy"'} allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`
+  : `<div class="empty"><div class="row"><span>CLIP ${String(++n).padStart(2,"0")}</span><span>9:16</span></div><div class="mid">ADD<br>VIDEO</div><div class="row"><span>REC</span><span>00:00</span></div></div>`;
 for (const [key, list] of Object.entries(VIDEOS)) {
   document.querySelector(`[data-section="${key}"]`).innerHTML = list.map(v => `
     <figure class="clip">
-      <div class="frame${v.wide ? " wide" : ""}">${v.id
-        ? `<iframe src="https://www.youtube.com/embed/${v.id}?rel=0&modestbranding=1&playsinline=1${key === "hero" ? `&autoplay=1&mute=1&loop=1&controls=0&playlist=${v.id}` : ""}" title="${v.title}" ${key === "hero" ? "" : 'loading="lazy"'} allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`
-        : `<div class="empty"><div class="row"><span>CLIP ${String(++n).padStart(2,"0")}</span><span>9:16</span></div><div class="mid">ADD<br>VIDEO</div><div class="row"><span>REC</span><span>00:00</span></div></div>`}</div>
+      <div class="frame${v.wide ? " wide" : ""}">${player(v, key === "hero")}</div>
       <figcaption class="meta"><b>${v.title}</b><span>${v.info}</span></figcaption>
     </figure>`).join("");
 }
+
+// Only one video file plays at a time
+document.addEventListener("play", e => {
+  document.querySelectorAll(".wall video").forEach(o => o !== e.target && o.pause());
+}, true);
 
 // Caption-style hero: words light up one by one, then loop
 const cap = document.getElementById("cap");
