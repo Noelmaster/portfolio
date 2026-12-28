@@ -100,9 +100,6 @@ figcaption span{display:block;font-weight:400;font-size:15px;color:var(--soft)}
 .wipe input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:2;touch-action:pan-y}
 .wipe:focus-within{outline:3px solid var(--hot);outline-offset:4px}
 
-.about{margin:clamp(80px,10vw,160px) var(--pad) 0;border-top:1px solid var(--line);padding-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 48px}
-.about h3{font-size:17px;font-weight:600;margin-bottom:6px}
-.about p{color:var(--soft)}
 footer{overflow:clip;background:var(--hot);padding:clamp(56px,7vw,110px) var(--pad) clamp(40px,4vw,64px)}
 footer h2{font-size:clamp(52px,11.5vw,196px);line-height:.9;letter-spacing:-.05em;margin-bottom:clamp(36px,5vw,80px)}
 .mail{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;font-size:clamp(19px,2.2vw,32px);font-weight:500}
@@ -297,7 +294,7 @@ html:has(#studio[open]){overflow:hidden;scrollbar-gutter:stable}
   .lines button{grid-template-columns:minmax(0,1fr) auto}
   .lines svg{grid-column:1;height:32px}
   .lines img{grid-column:2;grid-row:1/3}
-  .ba,.about{grid-template-columns:minmax(0,1fr)}
+  .ba{grid-template-columns:minmax(0,1fr)}
   .wipe{justify-self:start}
   .make .cols{grid-template-columns:minmax(0,1fr)}
   .stage{grid-column:1;grid-row:auto;top:0;height:66svh;width:100%;aspect-ratio:auto;background:#0d0d0d;z-index:1}
@@ -355,9 +352,11 @@ html:has(#studio[open]){overflow:hidden;scrollbar-gutter:stable}
     <div class="own">
       <h2>The AI runs here, not in the cloud</h2>
       <div>
-        <p>The AI images, voices and video on this page were generated on my own computer, on a single 16 GB graphics card.</p>
+        <p>The AI images, voices and video on this page were generated on my own hardware.</p>
         <p>There is no charge per clip, so I can redo a take until it is right. And your product photos don't have to be uploaded to a video generator.</p>
         <dl>
+          <div><dt>Graphics cards</dt><dd>16 GB and 24 GB</dd></div>
+          <div><dt>Server</dt><dd>64 GB RAM</dd></div>
           <div><dt>Video</dt><dd>MiniMax H3</dd></div>
           <div><dt>Images</dt><dd>Qwen Image, Flux Klein</dd></div>
           <div><dt>Voices</dt><dd>Fish Audio, Chatterbox</dd></div>
@@ -446,11 +445,6 @@ html:has(#studio[open]){overflow:hidden;scrollbar-gutter:stable}
 
   <section class="band"><h2>Sales edits</h2><div class="grid" data-section="edits"></div></section>
 
-  <div class="about">
-    <div><h3>Output</h3><p>8 to 12 finished ads a week, vertical by default.</p></div>
-    <div><h3>Hours</h3><p>17:00 to 00:00 Brasília time, overlapping with the US and Australia.</p></div>
-    <div><h3>Tools</h3><p>Premiere Pro, DaVinci Resolve, CapCut, Remotion, ComfyUI, Python and Figma.</p></div>
-  </div>
 </main>
 
 <div class="rows" data-cut="in" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
